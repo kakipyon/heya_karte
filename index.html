@@ -36,6 +36,13 @@
     .score-text { font-size: 18px; font-weight: 800; }
     .score-ring { width: 64px; height: 64px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
     .score-inner { background: white; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 18px; }
+    .kirei-items { margin: 4px 0 16px; }
+    .kirei-row { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; }
+    .kirei-name { font-size: 12px; color: #555; width: 120px; flex-shrink: 0; }
+    .kirei-bar { flex: 1; height: 8px; background: #f0ece8; border-radius: 4px; overflow: hidden; }
+    .kirei-bar > div { height: 100%; border-radius: 4px; }
+    .kirei-pt { font-size: 12px; font-weight: 700; color: #555; width: 44px; text-align: right; flex-shrink: 0; }
+    .kirei-next { background: #eef7ec; border-radius: 12px; padding: 10px 12px; margin-bottom: 16px; font-size: 12px; color: #3f7a39; line-height: 1.6; }
     .sec-title { font-size: 12px; font-weight: 700; color: #4d9146; margin-bottom: 10px; }
     .problem-item { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 6px; }
     .dot { width: 6px; height: 6px; border-radius: 50%; background: #f87171; margin-top: 6px; flex-shrink: 0; }
@@ -381,6 +388,7 @@ function goToTimerOnlyMode() {
   timerOnlyMode = true;
   window.lastCategories = null;
   window.lastScore = 0;
+  window.lastKirei = null;
   aiTasks = [];
   selectedTasks = [];
   renderTaskList();
@@ -490,7 +498,15 @@ async function analyzeRoom() {
   }
 }
 
-function scoreColor(s) { return s <= 3 ? '#4ade80' : s <= 6 ? '#facc15' : '#f87171'; }
+// きれい度（100点満点・高いほど綺麗）の項目。api/analyze.js の KIREI_ITEMS と同じキー・配点
+const KIREI_ITEMS = [
+  { key: 'gomi', name: 'ゴミ・不要物', max: 20, hint: 'まずは目に入るゴミを1袋分まとめて出すと上がりやすい項目です' },
+  { key: 'yuka', name: '床の見える割合', max: 30, hint: '床に置いた物を1か所ずつ減らすと上がります' },
+  { key: 'dosen', name: '動線', max: 20, hint: 'ドアから奥まで、足を置ける道を1本つくると上がります' },
+  { key: 'kasanari', name: '物の積み重なり', max: 15, hint: '高く積まれた山を1つ崩して低くすると上がります' },
+  { key: 'heimen', name: '平らな面の空き', max: 15, hint: '机や棚の上を一部だけ空けると上がります' },
+];
+function kireiColor(k) { return k >= 70 ? '#4ade80' : k >= 40 ? '#facc15' : '#f87171'; }
 function showAnalysis(d) {
   if (d.error) {
     document.getElementById('error-box').textContent = d.error;
@@ -499,21 +515,31 @@ function showAnalysis(d) {
     document.getElementById('howto').style.display = 'block';
     return;
   }
-  const col = scoreColor(d.score);
-  const pct = d.score * 10;
+  const kirei = d.kirei;
+  const col = kireiColor(kirei);
+  const pct = kirei;
+  const items = d.items || {};
+  const itemRows = KIREI_ITEMS.map(it => {
+    const v = items[it.key] || 0;
+    return `<div class="kirei-row"><div class="kirei-name">${it.name}</div><div class="kirei-bar"><div style="width:${v / it.max * 100}%;background:${kireiColor(v / it.max * 100)}"></div></div><div class="kirei-pt">${v}/${it.max}</div></div>`;
+  }).join('');
+  const next = KIREI_ITEMS.find(it => it.key === d.nextItem);
+  const nextHtml = next ? `<div class="kirei-next">👉 次に上げやすい項目：<b>${next.name}</b>（いま${items[next.key] || 0}/${next.max}点）<br>${next.hint}</div>` : '';
   const problems = d.problems.map(p => `<div class="problem-item"><div class="dot"></div><div class="problem-text">${p}</div></div>`).join('');
   const stepsEncoded = encodeURIComponent(JSON.stringify(d.steps));
   document.getElementById('analysis-result').innerHTML = `
     <div class="card">
       <div class="score-wrap">
         <div>
-          <div class="score-label">散らかり度</div>
+          <div class="score-label">きれい度（100点満点）</div>
           <div class="score-text">${d.summary}</div>
         </div>
         <div class="score-ring" style="background:conic-gradient(${col} ${pct}%,#f0ece8 0);box-shadow:0 0 0 4px white,0 0 0 6px ${col}40">
-          <div class="score-inner" style="color:${col}">${d.score}</div>
+          <div class="score-inner" style="color:${col}">${kirei}</div>
         </div>
       </div>
+      <div class="kirei-items">${itemRows}</div>
+      ${nextHtml}
       <div class="sec-title">⚠️ 問題点</div>
       ${problems}
     </div>
@@ -526,7 +552,8 @@ function showAnalysis(d) {
   aiTasks = d.steps.map(s => s.action);
   window.lastProblems = d.problems;
   window.lastCategories = Array.isArray(d.categories) ? d.categories : [];
-  window.lastScore = d.score;
+  window.lastScore = d.score; // 記事の振り分け用（従来の散らかり度1〜10）
+  window.lastKirei = kirei;
 }
 
 function goToTaskScreen(stepsEncoded) {
@@ -785,7 +812,7 @@ let selectedConcerns = [];
 
 function renderRecommend() {
   const hasDiagnosis = Array.isArray(window.lastCategories);
-  const picks = hasDiagnosis ? pickRecommendedIdeas(window.lastCategories, window.lastScore || 0) : [];
+  const picks = hasDiagnosis ? pickRecommendedIdeas(window.lastCategories, window.lastKirei) : [];
   const hasPicks = picks.length > 0;
 
   document.getElementById('recommend-sub').textContent = hasPicks
