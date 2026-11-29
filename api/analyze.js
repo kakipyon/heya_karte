@@ -1,6 +1,6 @@
 const convert = require('heic-convert');
 
-// 記事のtags（js/ideas.js の CONCERNS）と同じキー。mindset はAIに選ばせず、フロント側でスコア5以上のとき付与する
+// 記事のtags（js/ideas.js の CONCERNS）と同じキー。mindset はAIに選ばせず、フロント側できれい度50点以下のとき付与する
 const ALLOWED_CATEGORIES = ['clothes', 'small_items', 'small_space', 'paper', 'mold', 'kitchen', 'furniture', 'cable'];
 
 const DAILY_LIMIT = 3;

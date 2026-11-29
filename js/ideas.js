@@ -659,11 +659,11 @@ function availableConcerns() {
 
 // 診断結果から、片付け後に見せる記事を最大max件選ぶ
 // ・各カテゴリから1件ずつ → 枠が余れば同じカテゴリの別記事
-// ・スコア5以上は mindset の記事を必ず入れる（AIの出力には依存させない）
-function pickRecommendedIdeas(categories, score, max = 3) {
+// ・きれい度50点以下は mindset の記事を必ず入れる（AIの出力には依存させない）
+function pickRecommendedIdeas(categories, kirei, max = 3) {
   const known = CONCERNS.map(c => c.key);
   const cats = [...new Set(categories || [])].filter(c => c !== 'mindset' && known.includes(c));
-  const wantMindset = (score || 0) >= 5;
+  const wantMindset = typeof kirei === 'number' && kirei <= 50;
   const mindsetSlots = wantMindset ? (cats.length > 0 ? 1 : 2) : 0;
   const physicalMax = max - mindsetSlots;
   const picked = [];

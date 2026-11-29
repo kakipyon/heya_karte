@@ -388,6 +388,7 @@ function goToTimerOnlyMode() {
   timerOnlyMode = true;
   window.lastCategories = null;
   window.lastScore = 0;
+  window.lastKirei = null;
   aiTasks = [];
   selectedTasks = [];
   renderTaskList();
@@ -811,7 +812,7 @@ let selectedConcerns = [];
 
 function renderRecommend() {
   const hasDiagnosis = Array.isArray(window.lastCategories);
-  const picks = hasDiagnosis ? pickRecommendedIdeas(window.lastCategories, window.lastScore || 0) : [];
+  const picks = hasDiagnosis ? pickRecommendedIdeas(window.lastCategories, window.lastKirei) : [];
   const hasPicks = picks.length > 0;
 
   document.getElementById('recommend-sub').textContent = hasPicks
