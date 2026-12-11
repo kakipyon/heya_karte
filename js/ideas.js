@@ -598,6 +598,78 @@ const IDEAS = [
       },
     ]
   },
+  {
+    id: 'cutefurniture',
+    tags: ['furniture'],
+    genre: 'D',
+    order: 30,
+    icon: '🎀',
+    title: '見た目も妥協したくない！かわいい家具の選び方',
+    sub: 'テイスト別に、お部屋が好きになる家具をご紹介',
+    image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80',
+    column: `
+      <p class="column-text">収納は増えたけど、なんだか味気ない。安さと機能で選んだら、部屋が好きになれない。そんなお悩みの方に、見た目で選んでも失敗しない家具の選び方をご紹介。</p>
+
+      <div class="column-title">かわいい家具を選ぶコツ</div>
+      <div class="column-h2">⚫︎先に「テイスト」をひとつ決める</div>
+      <p class="column-text">ナチュラル、くすみカラー、韓国風、レトロ。好きなものを全部集めると、ひとつひとつはかわいいのに部屋全体はちぐはぐに。まずは軸になるテイストをひとつ決めてから選ぶと、まとまりが出ます。</p>
+      <div class="column-h2">⚫︎色は3色までにしぼる</div>
+      <p class="column-text">床や壁の色をベースに、家具の色、差し色の3つまでにすると、すっきり見えます。迷ったら白・木目・ベージュをベースにすると、どのテイストにも合わせやすいです。</p>
+      <div class="column-h2">⚫︎大きい家具ほどシンプルに</div>
+      <p class="column-text">ベッドや棚など大きい家具はシンプルなものを選び、かわいさは小さい家具や小物で足すのがおすすめ。模様替えもしやすく、飽きにくい部屋になります。</p>
+
+      <div class="column-title">テイスト別の選び方</div>
+      <div class="column-h2">⚫︎ナチュラル：木目とやわらかい素材</div>
+      <p class="column-text">明るい木目にラタンやコットンを合わせると、やさしい雰囲気に。どんな部屋にもなじみやすく、はじめてでも失敗しにくいテイストです。</p>
+      <div class="column-h2">⚫︎くすみカラー：グレーがかったやさしい色</div>
+      <p class="column-text">くすみピンク、セージグリーン、ラベンダーなど、少しグレーを混ぜたような色。派手になりすぎず、白い家具に1〜2点足すだけで印象が変わります。</p>
+      <div class="column-h2">⚫︎韓国風：白×曲線×アイボリー</div>
+      <p class="column-text">白やアイボリーを中心に、丸みのある鏡やウェーブ形の小物を合わせるのがポイント。物を出しすぎないことで、あの抜け感が出ます。</p>
+      <div class="column-h2">⚫︎レトロ：丸いフォルムと濃いめの木</div>
+      <p class="column-text">脚の細い家具や、丸みのあるデザインが特徴。濃いめの木目にマスタードやグリーンを差し色にすると、喫茶店のような落ち着いた雰囲気に。</p>
+
+      <div class="column-title">かわいくても「使いやすさ」は外さない</div>
+      <ul class="column-list">
+        <li>扉付き・引き出し付きなど、中身が隠せるものを選ぶと生活感が出にくい</li>
+        <li>脚付きの家具は床が見えて部屋が広く見え、掃除もしやすい</li>
+        <li>デザインだけで選ばず、置く場所のサイズを測ってから買う</li>
+        <li>今ある家具を全部買い替えなくても、布や小物でテイストは寄せられる</li>
+      </ul>
+    `,
+    productGroups: [
+      {
+        title: 'ナチュラル',
+        note: '木目とラタンでやさしい雰囲気に。どのテイストとも合わせやすい。',
+        products: [
+          { name: 'ベルメゾン 洗えるラタン風バスケット', sub: '水洗いできる樹脂製・洗面所やランドリーにも', url: 'https://www.amazon.co.jp/dp/B0BD3JQ917?tag=heyakarte-22' },
+          { name: 'スリーピー 木製オープンラック 2段', sub: '天然木の桐材（無垢）・見せる収納にも', url: 'https://www.amazon.co.jp/dp/B07TZNZ7Z2?tag=heyakarte-22' },
+        ]
+      },
+      {
+        title: 'くすみカラー',
+        note: '白い家具に1〜2点足すだけで、部屋の印象がやわらかくなる。',
+        products: [
+          { name: '白井産業 カラーボックス ルチカ 3段', sub: 'グレイッシュピンク・ヘイズグリーンなどくすみカラー6色', url: 'https://www.amazon.co.jp/dp/B0CCCZ1LLD?tag=heyakarte-22' },
+          { name: 'ぼん家具 ふた付き収納ボックス', sub: 'カラーボックスに入るサイズ・折りたたみ式', url: 'https://www.amazon.co.jp/dp/B0113YDDLE?tag=heyakarte-22' },
+        ]
+      },
+      {
+        title: '韓国風',
+        note: '白・アイボリーと曲線のデザインで抜け感を出す。',
+        products: [
+          { name: 'Russel ウェーブミラー', sub: '壁掛け・卓上の2WAY・ホワイトなど5色', url: 'https://www.amazon.co.jp/dp/B0CGPYH6MR?tag=heyakarte-22' },
+          { name: '山崎実業 tower 丸型サイドテーブル', sub: '天然木の天板×スチール・ベッド横やソファ横に', url: 'https://www.amazon.co.jp/s?k=山崎実業+tower+丸型サイドテーブル&tag=heyakarte-22' },
+        ]
+      },
+      {
+        title: 'レトロ',
+        note: '丸いフォルムと濃いめの木目で落ち着いた雰囲気に。',
+        products: [
+          { name: '天然木ミンディ材 キャビネット チェスト 幅80', sub: '完成品・脚付き・引き出しで生活感を隠せる', url: 'https://www.amazon.co.jp/dp/B0C5HMR6L1?tag=heyakarte-22' },
+        ]
+      },
+    ]
+  },
   // 今後ここにカテゴリを追加していく
 ];
 
