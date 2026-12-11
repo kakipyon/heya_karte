@@ -497,6 +497,7 @@ const IDEAS = [
     icon: '🔌',
     title: '配線・コードがごちゃごちゃする',
     sub: '減らす・まとめる・隠すの3ステップ',
+    image: 'https://images.unsplash.com/photo-1601467450590-8c3d11cde2fd?w=600&q=80',
     column: `
       <div class="column-title">ごちゃつく原因を知る</div>
       <div class="column-h2">⚫︎使っていないケーブルが挿さりっぱなし</div>
@@ -541,6 +542,135 @@ const IDEAS = [
     ]
   },
   {
+    id: 'kitchen',
+    tags: ['kitchen'],
+    genre: 'B',
+    order: 50,
+    icon: '🍳',
+    title: 'キッチンがすぐごちゃごちゃになる',
+    sub: '作業台・シンク下・コンロ周りの整え方',
+    image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&q=80',
+    column: `
+      <div class="column-title">まずは「作業台に何も置かない」</div>
+      <p class="column-text">調味料、キッチンペーパー、洗った食器。気づけば作業台がモノでいっぱいで、料理するスペースがない…ということはありませんか？ 作業台が空いているだけで、料理も片付けもぐっとラクになります。</p>
+
+      <div class="column-title">手放す基準を作る</div>
+      <div class="column-h2">⚫︎1年以上使っていない調理器具</div>
+      <p class="column-text">ホットサンドメーカー、たこ焼き器、何本もあるお玉。「いつか使う」はたいてい来ません。同じ役割のものが2つ以上あれば、1つに絞ってみて。</p>
+      <div class="column-h2">⚫︎賞味期限切れの調味料・食品</div>
+      <p class="column-text">棚の奥に眠っている調味料や乾物は、一度全部出して期限をチェック。同じものが2本出てきたら、ストックの持ちすぎのサインです。</p>
+      <div class="column-h2">⚫︎たまり続ける紙袋・保冷剤・割り箸</div>
+      <p class="column-text">「もらったから取っておく」ものは、上限を決めて。たとえば「紙袋はこの箱に入る分だけ」と決めると、増えすぎを防げます。</p>
+
+      <div class="column-title">場所ごとに整える</div>
+      <div class="column-h2">⚫︎コンロ周り：毎日使うものだけ</div>
+      <p class="column-text">コンロの近くには、毎日使う調味料とよく使うツールだけ。油はねで汚れやすい場所なので、ラックや扉付きの収納に入れておくと掃除もラクです。</p>
+      <div class="column-h2">⚫︎シンク下：「立てる」と取り出しやすい</div>
+      <p class="column-text">フライパンや鍋のふたを重ねて入れると、下のものが取り出しにくくなります。スタンドを使って本棚のように立てて収納すると、ひと目で分かってサッと取り出せます。</p>
+      <div class="column-h2">⚫︎冷蔵庫の側面・壁：「浮かせる」</div>
+      <p class="column-text">キッチンペーパーやラップは、マグネット式のホルダーで冷蔵庫の側面に。作業台の上が一気に空きます。</p>
+
+      <div class="column-title">きれいをキープするコツ</div>
+      <ul class="column-list">
+        <li>使ったら「元の場所に戻す」まででワンセット</li>
+        <li>寝る前に作業台の上だけはリセットする</li>
+        <li>ストックは「1つ使ったら1つ買う」でため込まない</li>
+        <li>詰め込みすぎず、収納は8割を目安に</li>
+      </ul>
+    `,
+    productGroups: [
+      {
+        title: 'シンク下を立てて使う',
+        note: 'フライパンや鍋ぶたを立てて、排水管まわりのスペースもムダなく使う。',
+        products: [
+          { name: '山崎実業 tower シンク下 伸縮 鍋蓋＆フライパンスタンド', sub: '幅に合わせて伸縮・フライパンも鍋ぶたも立てて収納', url: 'https://www.amazon.co.jp/s?k=山崎実業+シンク下+伸縮+鍋蓋%26フライパンスタンド+タワー&tag=heyakarte-22' },
+          { name: 'シンク下 伸縮ラック 2段', sub: '排水管をよけて設置・洗剤やボトルのストックに', url: 'https://www.amazon.co.jp/s?k=シンク下+収納ラック+伸縮+2段&tag=heyakarte-22' },
+        ]
+      },
+      {
+        title: '作業台を空ける',
+        note: '浮かせる・隠す・引き出すで、作業台の上にモノを置かない。',
+        products: [
+          { name: '山崎実業 マグネット キッチンペーパーホルダー', sub: '冷蔵庫の側面に貼るだけ', url: 'https://www.amazon.co.jp/s?k=山崎実業+マグネット+キッチンペーパーホルダー&tag=heyakarte-22' },
+          { name: '山崎実業 tower 隠せる調味料ラック', sub: 'コンロ横で油はねから守りながら目隠し', url: 'https://www.amazon.co.jp/s?k=山崎実業+隠せる+調味料ラック+タワー&tag=heyakarte-22' },
+          { name: '山崎実業 tower 家電下引き出し＆スライドテーブル', sub: '炊飯器や電子レンジの下に・湯気対策にも', url: 'https://www.amazon.co.jp/s?k=山崎実業+家電下+引き出し+スライドテーブル&tag=heyakarte-22' },
+        ]
+      },
+    ]
+  },
+  {
+    id: 'cutefurniture',
+    tags: ['furniture'],
+    genre: 'D',
+    order: 30,
+    icon: '🎀',
+    title: '見た目も妥協したくない！かわいい家具の選び方',
+    sub: 'テイスト別に、お部屋が好きになる家具をご紹介',
+    image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80',
+    column: `
+      <p class="column-text">収納は増えたけど、なんだか味気ない。安さと機能で選んだら、部屋が好きになれない。そんなお悩みの方に、見た目で選んでも失敗しない家具の選び方をご紹介。</p>
+
+      <div class="column-title">かわいい家具を選ぶコツ</div>
+      <div class="column-h2">⚫︎先に「テイスト」をひとつ決める</div>
+      <p class="column-text">ナチュラル、くすみカラー、韓国風、レトロ。好きなものを全部集めると、ひとつひとつはかわいいのに部屋全体はちぐはぐに。まずは軸になるテイストをひとつ決めてから選ぶと、まとまりが出ます。</p>
+      <div class="column-h2">⚫︎色は3色までにしぼる</div>
+      <p class="column-text">床や壁の色をベースに、家具の色、差し色の3つまでにすると、すっきり見えます。迷ったら白・木目・ベージュをベースにすると、どのテイストにも合わせやすいです。</p>
+      <div class="column-h2">⚫︎大きい家具ほどシンプルに</div>
+      <p class="column-text">ベッドや棚など大きい家具はシンプルなものを選び、かわいさは小さい家具や小物で足すのがおすすめ。模様替えもしやすく、飽きにくい部屋になります。</p>
+
+      <div class="column-title">テイスト別の選び方</div>
+      <div class="column-h2">⚫︎ナチュラル：木目とやわらかい素材</div>
+      <p class="column-text">明るい木目にラタンやコットンを合わせると、やさしい雰囲気に。どんな部屋にもなじみやすく、はじめてでも失敗しにくいテイストです。</p>
+      <div class="column-h2">⚫︎くすみカラー：グレーがかったやさしい色</div>
+      <p class="column-text">くすみピンク、セージグリーン、ラベンダーなど、少しグレーを混ぜたような色。派手になりすぎず、白い家具に1〜2点足すだけで印象が変わります。</p>
+      <div class="column-h2">⚫︎韓国風：白×曲線×アイボリー</div>
+      <p class="column-text">白やアイボリーを中心に、丸みのある鏡やウェーブ形の小物を合わせるのがポイント。物を出しすぎないことで、あの抜け感が出ます。</p>
+      <div class="column-h2">⚫︎レトロ：丸いフォルムと濃いめの木</div>
+      <p class="column-text">脚の細い家具や、丸みのあるデザインが特徴。濃いめの木目にマスタードやグリーンを差し色にすると、喫茶店のような落ち着いた雰囲気に。</p>
+
+      <div class="column-title">かわいくても「使いやすさ」は外さない</div>
+      <ul class="column-list">
+        <li>扉付き・引き出し付きなど、中身が隠せるものを選ぶと生活感が出にくい</li>
+        <li>脚付きの家具は床が見えて部屋が広く見え、掃除もしやすい</li>
+        <li>デザインだけで選ばず、置く場所のサイズを測ってから買う</li>
+        <li>今ある家具を全部買い替えなくても、布や小物でテイストは寄せられる</li>
+      </ul>
+    `,
+    productGroups: [
+      {
+        title: 'ナチュラル',
+        note: '木目とラタンでやさしい雰囲気に。どのテイストとも合わせやすい。',
+        products: [
+          { name: 'ベルメゾン 洗えるラタン風バスケット', sub: '水洗いできる樹脂製・洗面所やランドリーにも', url: 'https://www.amazon.co.jp/dp/B0BD3JQ917?tag=heyakarte-22' },
+          { name: 'スリーピー 木製オープンラック 2段', sub: '天然木の桐材（無垢）・見せる収納にも', url: 'https://www.amazon.co.jp/dp/B07TZNZ7Z2?tag=heyakarte-22' },
+        ]
+      },
+      {
+        title: 'くすみカラー',
+        note: '白い家具に1〜2点足すだけで、部屋の印象がやわらかくなる。',
+        products: [
+          { name: '白井産業 カラーボックス ルチカ 3段', sub: 'グレイッシュピンク・ヘイズグリーンなどくすみカラー6色', url: 'https://www.amazon.co.jp/dp/B0CCCZ1LLD?tag=heyakarte-22' },
+          { name: 'ぼん家具 ふた付き収納ボックス', sub: 'カラーボックスに入るサイズ・折りたたみ式', url: 'https://www.amazon.co.jp/dp/B0113YDDLE?tag=heyakarte-22' },
+        ]
+      },
+      {
+        title: '韓国風',
+        note: '白・アイボリーと曲線のデザインで抜け感を出す。',
+        products: [
+          { name: 'Russel ウェーブミラー', sub: '壁掛け・卓上の2WAY・ホワイトなど5色', url: 'https://www.amazon.co.jp/dp/B0CGPYH6MR?tag=heyakarte-22' },
+          { name: '山崎実業 tower 丸型サイドテーブル', sub: '天然木の天板×スチール・ベッド横やソファ横に', url: 'https://www.amazon.co.jp/s?k=山崎実業+tower+丸型サイドテーブル&tag=heyakarte-22' },
+        ]
+      },
+      {
+        title: 'レトロ',
+        note: '丸いフォルムと濃いめの木目で落ち着いた雰囲気に。',
+        products: [
+          { name: '天然木ミンディ材 キャビネット チェスト 幅80', sub: '完成品・脚付き・引き出しで生活感を隠せる', url: 'https://www.amazon.co.jp/dp/B0C5HMR6L1?tag=heyakarte-22' },
+        ]
+      },
+    ]
+  },
+  {
     id: 'bosai',
     tags: ['small_items'],
     genre: 'C',
@@ -548,6 +678,7 @@ const IDEAS = [
     icon: '🎒',
     title: '防災グッズを常備しておこう',
     sub: '水・食料・トイレから。普段の暮らしの延長で備える',
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80',
     column: `
       <p class="column-text">防災グッズは「全部そろえなきゃ」と思うと手が止まってしまう。まずは優先度の高いものから、少しずつで大丈夫。しまう場所まで決めておくと、いざというときに慌てない。</p>
       <div class="column-title">まずそろえたい優先度の高い6つ</div>

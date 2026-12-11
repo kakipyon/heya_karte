@@ -301,7 +301,7 @@
     </button>
     <button class="choice-btn gray" onclick="reAnalyze()">
       <span class="choice-icon">📷</span>
-      <span>部屋を再分析する</span>
+      <span id="reanalyze-label">部屋を再分析する</span>
     </button>
     <button class="choice-btn gray" onclick="endCleaning()">
       <span class="choice-icon">🌙</span>
@@ -623,6 +623,8 @@ function addCustomTask() {
   if (!val) return;
   if (aiTasks.length >= 10) { showToast('タスクが多すぎます'); return; }
   aiTasks.push(val);
+  // 自分で追加したタスクはやる前提なので最初から選択状態にする
+  if (!selectedTasks.includes(val)) selectedTasks.push(val);
   input.value = '';
   renderTaskList();
 }
@@ -762,6 +764,8 @@ function goToFinish() {
 function showContinueChoice() {
   document.getElementById('finish-step-1').style.display = 'none';
   document.getElementById('finish-step-2').style.display = 'block';
+  // 分析せずにタイマーだけで片付けた場合は「再」分析ではないので文言を変える
+  document.getElementById('reanalyze-label').textContent = timerOnlyMode ? '部屋を分析する' : '部屋を再分析する';
   window.scrollTo(0, 0);
 }
 
