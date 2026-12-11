@@ -896,6 +896,7 @@ function openIdea(id) {
   `;
 
   detail.style.display = 'block';
+  detail.scrollTop = 0; // 記事画面は独自にスクロールするので、こちらをリセットして必ず先頭から表示
   history.pushState({ ideaId: id }, '', '');
   window.scrollTo(0, 0);
   // 他の記事一覧を追加
