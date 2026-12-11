@@ -59,40 +59,40 @@ const IDEAS = [
         title: 'ハンガーラック',
         note: 'お気に入りの洋服を掛けて収納できる便利アイテム。クローゼットがなくても、見せる収納としておしゃれに使える。',
         products: [
-          { name: 'ドウシシャ 2段ハンガーラック', sub: '工具不要で組立可能 夏服約68着収納可能', url: 'https://amzn.to/4a9pvcf' },
-          { name: 'SONGMICS ハンガーラック', sub: 'フレキシブル調整 組立簡単', url: 'https://amzn.to/4vZ8mdM' },
+          { name: 'ドウシシャ 2段ハンガーラック', sub: '工具不要で組立可能 夏服約68着収納可能', url: 'https://www.amazon.co.jp/dp/B0FCRPWMN9?tag=heyakarte0b-22' },
+          { name: 'SONGMICS ハンガーラック', sub: 'フレキシブル調整 組立簡単', url: 'https://www.amazon.co.jp/dp/B0G8XJNJHT?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'ハンガー',
         note: 'ハンガーラックと合わせて揃えるのがおすすめ。素材や色を統一すると、見た目の統一感がアップ。',
         products: [
-          { name: 'Amazonベーシック ハンガー 30本', sub: 'ベルベット素材 超薄型', url: 'https://amzn.to/4uHsOi3' },
-          { name: 'MIGABER ハンガー 20本', sub: '滑り止めPVCコーティング', url: 'https://amzn.to/4el5Mc6' },
+          { name: 'Amazonベーシック ハンガー 30本', sub: 'ベルベット素材 超薄型', url: 'https://www.amazon.co.jp/dp/B0756DXV8M?tag=heyakarte0b-22' },
+          { name: 'MIGABER ハンガー 20本', sub: '滑り止めPVCコーティング', url: 'https://www.amazon.co.jp/dp/B0BB5Q78X7?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'チェスト',
         note: '洋服を畳んでしまうのに便利。Tシャツやニットなど、干すと型崩れしやすい衣類の収納にぴったり。',
         products: [
-          { name: 'アイリスオーヤマ チェスト 4段', sub: '豊富なサイズ展開 組み立て不要', url: 'https://amzn.to/4esRyVb' },
-          { name: '天馬 チェスト 4段', sub: '豊富なサイズ展開 組み立て不要 安心ロック機能', url: 'https://amzn.to/4uHrT15' },
+          { name: 'アイリスオーヤマ チェスト 4段', sub: '豊富なサイズ展開 組み立て不要', url: 'https://www.amazon.co.jp/dp/B06WLL22DS?tag=heyakarte0b-22' },
+          { name: '天馬 チェスト 4段', sub: '豊富なサイズ展開 組み立て不要 安心ロック機能', url: 'https://www.amazon.co.jp/dp/B0FN6KNZSP?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'ベッド下収納',
         note: 'デッドスペースを有効活用できる収納アイテム。購入前にベッド下の高さを確認しておくのが必須。',
         products: [
-          { name: 'Amazonベーシック 布製ベッド下収納', sub: '2個セット', url: 'https://amzn.to/4fVvhSu' },
-          { name: 'アイリスオーヤマ 収納ケース', sub: 'クリア', url: 'https://amzn.to/3QrQvwW' },
+          { name: 'Amazonベーシック 布製ベッド下収納', sub: '2個セット', url: 'https://www.amazon.co.jp/dp/B07JJFF9Z9?tag=heyakarte0b-22' },
+          { name: 'アイリスオーヤマ 収納ケース', sub: 'クリア', url: 'https://www.amazon.co.jp/dp/B07MKKNHRH?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '圧縮袋',
         note: 'オフシーズンの衣類をコンパクトに収納できる便利グッズ。衣替えのタイミングでまとめて使うのがおすすめ。',
         products: [
-          { name: 'Amazonベーシック 衣類圧縮袋 15枚', sub: '掃除機不要・ハンドポンプ付き', url: 'https://amzn.to/4xIAmUE' },
-          { name: 'WANALIT 圧縮袋 12枚', sub: 'コードレス充電式ポンプ付き', url: 'https://amzn.to/3Sxsk0A' },
+          { name: 'Amazonベーシック 衣類圧縮袋 15枚', sub: '掃除機不要・ハンドポンプ付き', url: 'https://www.amazon.co.jp/dp/B07RP7TJVT?tag=heyakarte0b-22' },
+          { name: 'WANALIT 圧縮袋 12枚', sub: 'コードレス充電式ポンプ付き', url: 'https://www.amazon.co.jp/dp/B0GX5LLCP6?tag=heyakarte0b-22' },
         ]
       },
     ],
@@ -133,18 +133,18 @@ const IDEAS = [
         title: '収納バスケット',
         note: '定位置作りに最適な収納アイテム。蓋なしで取り出しやすく、戻すハードルが低いのがポイント。',
         products: [
-          { name: '不二貿易 折りたたみコンテナ かご', sub: 'ブラック・取っ手付き', url: 'https://amzn.to/4bqRpkm' },
-          { name: 'X XUNTAO 収納ボックス 折り畳み', sub: '蓋付き・積み重ね可能', url: 'https://amzn.to/4az6BLY' },
-          { name: '山善 どこでも収納ボックス 3個セット', sub: 'カラーボックス対応', url: 'https://amzn.to/4aURgWr' },
+          { name: '不二貿易 折りたたみコンテナ かご', sub: 'ブラック・取っ手付き', url: 'https://www.amazon.co.jp/dp/B09B3RFW51?tag=heyakarte0b-22' },
+          { name: 'X XUNTAO 収納ボックス 折り畳み', sub: '蓋付き・積み重ね可能', url: 'https://www.amazon.co.jp/dp/B0BG8G194G?tag=heyakarte0b-22' },
+          { name: '山善 どこでも収納ボックス 3個セット', sub: 'カラーボックス対応', url: 'https://www.amazon.co.jp/dp/B094QM64D9?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'フック・壁面収納',
         note: 'カバンや上着など「とりあえず置きがち」なものの定位置作りに。壁を使えば床が広くなる。',
         products: [
-          { name: '山崎実業 ジョイントハンガー リングス', sub: 'ブラック', url: 'https://amzn.to/4y0uhD2' },
-          { name: 'umbra フリップフック 壁掛けフック', sub: 'シャインホワイト', url: 'https://amzn.to/3RfLsQw' },
-          { name: '萩原 突っ張りラック 壁面収納', sub: '木目調スリム・ブラウン', url: 'https://amzn.to/44Jt4CB' },
+          { name: '山崎実業 ジョイントハンガー リングス', sub: 'ブラック', url: 'https://www.amazon.co.jp/dp/B0026ZBGHS?tag=heyakarte0b-22' },
+          { name: 'umbra フリップフック 壁掛けフック', sub: 'シャインホワイト', url: 'https://www.amazon.co.jp/dp/B0053GBC1C?tag=heyakarte0b-22' },
+          { name: '萩原 突っ張りラック 壁面収納', sub: '木目調スリム・ブラウン', url: 'https://www.amazon.co.jp/dp/B09377ML7H?tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -177,38 +177,38 @@ const IDEAS = [
         title: 'ぬいぐるみ収納',
         note: 'ハンモック式なら壁に取り付けるだけで、ぬいぐるみをおしゃれに飾れる。床置きしなくて済むので部屋もスッキリ。',
         products: [
-          { name: 'Honeyera ぬいぐるみ収納ハンモック', sub: 'ハンモック式', url: 'https://amzn.to/4v87GC1' },
+          { name: 'Honeyera ぬいぐるみ収納ハンモック', sub: 'ハンモック式', url: 'https://www.amazon.co.jp/dp/B09TG8QP2Z?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'フィギュア・ディスプレイケース',
         note: 'ホコリから守りながらおしゃれに飾れる。アクリルケースは透明で中身が見えるのがポイント。',
         products: [
-          { name: 'OOLTAKU フィギュアケース', sub: '組み立て式アクリルケース', url: 'https://amzn.to/4fgS8XM' },
-          { name: '不二貿易 コレクションケース 3段', sub: 'ホワイト・強化ガラス', url: 'https://amzn.to/4eFJMsw' },
+          { name: 'OOLTAKU フィギュアケース', sub: '組み立て式アクリルケース', url: 'https://www.amazon.co.jp/dp/B0CHBSZCLS?tag=heyakarte0b-22' },
+          { name: '不二貿易 コレクションケース 3段', sub: 'ホワイト・強化ガラス', url: 'https://www.amazon.co.jp/dp/B01N53660V?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '棚・ラック',
         note: '推し区画を作るための土台。大容量でグッズをまとめて飾れる。',
         products: [
-          { name: 'LOWYA 推し活グッズ収納 コミックラック', sub: 'スリム・大容量・ホワイト', url: 'https://amzn.to/4wmYV7Q' },
-          { name: 'チチロバ ワイヤー収納棚', sub: '大容量・組立簡単', url: 'https://amzn.to/44vvxRj' },
+          { name: 'LOWYA 推し活グッズ収納 コミックラック', sub: 'スリム・大容量・ホワイト', url: 'https://www.amazon.co.jp/dp/B0CWL2NM9J?tag=heyakarte0b-22' },
+          { name: 'チチロバ ワイヤー収納棚', sub: '大容量・組立簡単', url: 'https://www.amazon.co.jp/dp/B09H4NM5ZG?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '小物・缶バッジ収納',
         note: '缶バッジやキーホルダーなど細かいグッズの収納に。まとめて飾れるのでコレクションが映える。',
         products: [
-          { name: 'Leap Raupe キーホルダー めじるしチャーム 120個掛け', sub: '卓上タイプ', url: 'https://amzn.to/4xYyTJP' },
-          { name: 'VENGOO 缶バッジカバー 収納ファイル', sub: '缶バッジ・キーホルダー対応', url: 'https://amzn.to/4vHD1fJ' },
+          { name: 'Leap Raupe キーホルダー めじるしチャーム 120個掛け', sub: '卓上タイプ', url: 'https://www.amazon.co.jp/dp/B0GKF7QF8P?tag=heyakarte0b-22' },
+          { name: 'VENGOO 缶バッジカバー 収納ファイル', sub: '缶バッジ・キーホルダー対応', url: 'https://www.amazon.co.jp/dp/B0DKS4XV3K?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '照明',
         note: '推しカラーのライトで区画を演出。RGB対応なのでどんな推しカラーにも対応できる。',
         products: [
-          { name: 'Lepro LEDテープライト 5m RGB', sub: '間接照明・テープライト', url: 'https://amzn.to/4p79iKP' },
+          { name: 'Lepro LEDテープライト 5m RGB', sub: '間接照明・テープライト', url: 'https://www.amazon.co.jp/dp/B08734JYZH?tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -247,16 +247,16 @@ const IDEAS = [
         title: 'スリム収納ワゴン',
         note: 'キャスター付きで移動が簡単。冷蔵庫横・洗面所の隙間にぴったり。幅13〜14cmの超スリムタイプ。',
         products: [
-          { name: 'SPACEKEEPER キッチンワゴン 3段', sub: '工具不要・キャスター付き・幅13cm', url: 'https://amzn.to/4uLqCpU' },
-          { name: 'ライクイット キッチン収納 4段', sub: '組立済み・キャスター付き・幅14cm', url: 'https://amzn.to/4vnmXje' },
+          { name: 'SPACEKEEPER キッチンワゴン 3段', sub: '工具不要・キャスター付き・幅13cm', url: 'https://www.amazon.co.jp/dp/B09WMV7X7J?tag=heyakarte0b-22' },
+          { name: 'ライクイット キッチン収納 4段', sub: '組立済み・キャスター付き・幅14cm', url: 'https://www.amazon.co.jp/dp/B0181PQ9NW?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'スリム棚・ラック',
         note: '幅30cmのスリムタイプ。本・書類・洗面用品など縦に収納したいものに最適。',
         products: [
-          { name: 'SoBuy 洗面所 隙間収納 ランドリーラック', sub: '幅30cm・組立時プラスドライバー必須', url: 'https://amzn.to/4wqOald' },
-          { name: 'ぼん家具 本棚 薄型ラック', sub: '幅30cm・木製・組立時ドライバー＆ハンマー必要', url: 'https://amzn.to/4gVOVhw' },
+          { name: 'SoBuy 洗面所 隙間収納 ランドリーラック', sub: '幅30cm・組立時プラスドライバー必須', url: 'https://www.amazon.co.jp/dp/B01JFP1CKM?tag=heyakarte0b-22' },
+          { name: 'ぼん家具 本棚 薄型ラック', sub: '幅30cm・木製・組立時ドライバー＆ハンマー必要', url: 'https://www.amazon.co.jp/dp/B0CH82WVYT?tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -288,28 +288,28 @@ const IDEAS = [
         title: '収納ワゴン',
         note: '折りたたみ式で組立不要。使わないときはコンパクトに収納できる。',
         products: [
-          { name: 'Hamone キッチンワゴン スチールラック 3段', sub: '折りたたみ式・組立不要', url: 'https://amzn.to/4y450Yv' },
+          { name: 'Hamone キッチンワゴン スチールラック 3段', sub: '折りたたみ式・組立不要', url: 'https://www.amazon.co.jp/dp/B0D2CMK7RR?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'カラーボックス・本棚',
         note: '組立不要で届いてすぐ使える本棚。リビング・寝室・子供部屋にも。',
         products: [
-          { name: 'ぼん家具 カラーボックス 木製本棚', sub: '収納ボックス・組立不要', url: 'https://amzn.to/4eX9K9T' },
+          { name: 'ぼん家具 カラーボックス 木製本棚', sub: '収納ボックス・組立不要', url: 'https://www.amazon.co.jp/dp/B01G1C4SUI?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'チェスト',
         note: '組立済みで届くチェスト。引き出しがすぐ使えるので衣類収納にそのまま活用できる。',
         products: [
-          { name: '天馬 チェスト 4段タンス', sub: '組立不要・組立済み', url: 'https://amzn.to/4p8TbfU' },
+          { name: '天馬 チェスト 4段タンス', sub: '組立不要・組立済み', url: 'https://www.amazon.co.jp/dp/B0DSBFM62V?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'シューズボックス',
         note: '3秒で組み立て完了の透明シューズボックス。靴の中身が見えるので取り出しやすい。',
         products: [
-          { name: 'AP LAB 折りたたみシューズボックス', sub: '3秒組立・透明', url: 'https://amzn.to/4vM1WPg' },
+          { name: 'AP LAB 折りたたみシューズボックス', sub: '3秒組立・透明', url: 'https://www.amazon.co.jp/dp/B0DZXMZ2F2?tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -366,24 +366,24 @@ const IDEAS = [
         title: '机に取り付けるタイプ',
         note: '机の表面積を減らさずに収納を増やせる。スペースを有効活用したい人におすすめ。',
         products: [
-          { name: 'Hoshinoi 卓上ラック 有孔ボード付き', sub: '木製・大容量', url: 'https://amzn.to/4ffr1wd' },
-          { name: 'VOOCYE 後付け引き出し テーブル下収納', sub: '穴あけ不要', url: 'https://amzn.to/4fnlrXJ' },
+          { name: 'Hoshinoi 卓上ラック 有孔ボード付き', sub: '木製・大容量', url: 'https://www.amazon.co.jp/dp/B0DY17FQLM?tag=heyakarte0b-22' },
+          { name: 'VOOCYE 後付け引き出し テーブル下収納', sub: '穴あけ不要', url: 'https://www.amazon.co.jp/dp/B0DMK6VSLB?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '机に置くタイプ',
         note: '手軽に設置できる卓上収納。よく使うものをまとめて置くのに便利。',
         products: [
-          { name: 'Aibiju 卓上本棚 デスク収納 2段', sub: '棚板高さ調節可・工具不要', url: 'https://amzn.to/4p8P4jY' },
-          { name: 'QIYVLOS デスクオーガナイザー 小物入れ', sub: '組立不要・大容量', url: 'https://amzn.to/4fjUlSg' },
+          { name: 'Aibiju 卓上本棚 デスク収納 2段', sub: '棚板高さ調節可・工具不要', url: 'https://www.amazon.co.jp/dp/B0D48D3ZHG?tag=heyakarte0b-22' },
+          { name: 'QIYVLOS デスクオーガナイザー 小物入れ', sub: '組立不要・大容量', url: 'https://www.amazon.co.jp/dp/B0CYZL2HLN?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '書類管理',
         note: '書類や雑誌が散らかりがちな人に。立てて収納するだけで机の上がすっきり。',
         products: [
-          { name: 'ALIOBC 伸縮自在ブックエンド 卓上本棚', sub: '倒れない・金属製', url: 'https://amzn.to/4p0R8Kx' },
-          { name: 'ライクイット A4ファイルボックス', sub: 'A4対応', url: 'https://amzn.to/4ve4CUK' },
+          { name: 'ALIOBC 伸縮自在ブックエンド 卓上本棚', sub: '倒れない・金属製', url: 'https://www.amazon.co.jp/dp/B09BFXM656?tag=heyakarte0b-22' },
+          { name: 'ライクイット A4ファイルボックス', sub: 'A4対応', url: 'https://www.amazon.co.jp/dp/B001U3YT80?tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -409,33 +409,33 @@ const IDEAS = [
         title: 'カバン収納',
         note: 'カバンを床に置かず立てて収納。型崩れ防止にもなり、取り出しやすさもアップ。',
         products: [
-          { name: '山崎実業 バッグ収納スタンド 2個組', sub: 'ホワイト', url: 'https://amzn.to/4p4UyvN' },
-          { name: 'Hongmeru 吊り下げ収納 折りたたみ', sub: '省スペース・防湿・取り付け簡単', url: 'https://amzn.to/4fjF2sH' },
+          { name: '山崎実業 バッグ収納スタンド 2個組', sub: 'ホワイト', url: 'https://www.amazon.co.jp/dp/B085BT6S9M?tag=heyakarte0b-22' },
+          { name: 'Hongmeru 吊り下げ収納 折りたたみ', sub: '省スペース・防湿・取り付け簡単', url: 'https://www.amazon.co.jp/dp/B08634HZCR?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '下着・靴下収納',
         note: '引き出しの中を仕切るだけで取り出しやすさが格段にアップ。毎日使うものだからこそ整えよう。',
         products: [
-          { name: 'Amazonベーシック 引き出し収納オーガナイザー', sub: 'グレー・下着類用', url: 'https://amzn.to/4gmyXwS' },
-          { name: 'Lifewit 引き出し調節可能仕切り', sub: 'プラスチック製', url: 'https://amzn.to/4ykESsO' },
+          { name: 'Amazonベーシック 引き出し収納オーガナイザー', sub: 'グレー・下着類用', url: 'https://www.amazon.co.jp/dp/B07JGWT8WB?tag=heyakarte0b-22' },
+          { name: 'Lifewit 引き出し調節可能仕切り', sub: 'プラスチック製', url: 'https://www.amazon.co.jp/dp/B0C4L9MTB7?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '多機能ハンガー',
         note: '省スペースで効率的に収納できるハンガー。クローゼットの限られたスペースを最大限に活用しよう。',
         products: [
-          { name: 'チチロバ パンツ・スラックスハンガー', sub: 'ステンレス・省スペース', url: 'https://amzn.to/4wrir3o' },
-          { name: 'DOIOWN ハンガー かたくずれ防止', sub: 'ステンレス・縦横両用・360°回転フック', url: 'https://amzn.to/4p12E8J' },
+          { name: 'チチロバ パンツ・スラックスハンガー', sub: 'ステンレス・省スペース', url: 'https://www.amazon.co.jp/dp/B0DZT2DVVY?tag=heyakarte0b-22' },
+          { name: 'DOIOWN ハンガー かたくずれ防止', sub: 'ステンレス・縦横両用・360°回転フック', url: 'https://www.amazon.co.jp/dp/B0BPS9K3ZJ?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '湿気対策',
         note: '湿気は衣類の大敵。カビや虫食いを防ぐために除湿剤・防虫剤は必須アイテム。',
         products: [
-          { name: 'ドライペット 備長炭 除湿剤 タンクタイプ', sub: 'どこでも用', url: 'https://amzn.to/4ya12Ok' },
-          { name: 'ムシューダ 衣類用防虫剤 防カビ剤配合', sub: '衣装ケース用・無香タイプ', url: 'https://amzn.to/3TjIaMD' },
-          { name: 'ムシューダ 衣類用防虫剤 防カビ剤配合', sub: 'クローゼット用・無香タイプ', url: 'https://amzn.to/4eMM2hC' },
+          { name: 'ドライペット 備長炭 除湿剤 タンクタイプ', sub: 'どこでも用', url: 'https://www.amazon.co.jp/dp/B09CP9TJDX?tag=heyakarte0b-22' },
+          { name: 'ムシューダ 衣類用防虫剤 防カビ剤配合', sub: '衣装ケース用・無香タイプ', url: 'https://www.amazon.co.jp/dp/B087TS2PR2?tag=heyakarte0b-22' },
+          { name: 'ムシューダ 衣類用防虫剤 防カビ剤配合', sub: 'クローゼット用・無香タイプ', url: 'https://www.amazon.co.jp/dp/B087TWL2Z8?tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -526,17 +526,17 @@ const IDEAS = [
         title: 'まとめる',
         note: '余ったコードを束ねたり、通り道を固定したりするのに。まずは結束バンドだけでもOK。',
         products: [
-          { name: '面ファスナーの結束バンド', sub: '何度でも付け外しできる', url: 'https://www.amazon.co.jp/s?k=結束バンド+面ファスナー+ケーブル&tag=heyakarte-22' },
-          { name: '粘着式ケーブルクリップ', sub: 'デスクの裏や壁に沿わせて固定', url: 'https://www.amazon.co.jp/s?k=ケーブルクリップ+粘着&tag=heyakarte-22' },
+          { name: '面ファスナーの結束バンド', sub: '何度でも付け外しできる', url: 'https://www.amazon.co.jp/s?k=結束バンド+面ファスナー+ケーブル&tag=heyakarte0b-22' },
+          { name: '粘着式ケーブルクリップ', sub: 'デスクの裏や壁に沿わせて固定', url: 'https://www.amazon.co.jp/s?k=ケーブルクリップ+粘着&tag=heyakarte0b-22' },
         ]
       },
       {
         title: '浮かせる・隠す',
         note: 'タップやルーターを床から上げて、見えないようにまとめる。掃除もしやすくなる。',
         products: [
-          { name: 'サンワサプライ クランプ式ケーブルトレー', sub: '天板に挟むだけ・穴あけ不要', url: 'https://www.amazon.co.jp/s?k=サンワサプライ+ケーブルトレー+クランプ&tag=heyakarte-22' },
-          { name: '山崎実業 tower キャスター付きケーブル収納ラック', sub: 'タップもルーターもまとめて収納', url: 'https://www.amazon.co.jp/s?k=山崎実業+キャスター付き+ケーブル収納ラック&tag=heyakarte-22' },
-          { name: '山崎実業 tower 壁付けケーブルラック', sub: 'コンセントごと隠せる・ペットのいたずら対策にも', url: 'https://www.amazon.co.jp/s?k=山崎実業+コンセントごと隠せる+壁付けケーブルラック&tag=heyakarte-22' },
+          { name: 'サンワサプライ クランプ式ケーブルトレー', sub: '天板に挟むだけ・穴あけ不要', url: 'https://www.amazon.co.jp/s?k=サンワサプライ+ケーブルトレー+クランプ&tag=heyakarte0b-22' },
+          { name: '山崎実業 tower キャスター付きケーブル収納ラック', sub: 'タップもルーターもまとめて収納', url: 'https://www.amazon.co.jp/s?k=山崎実業+キャスター付き+ケーブル収納ラック&tag=heyakarte0b-22' },
+          { name: '山崎実業 tower 壁付けケーブルラック', sub: 'コンセントごと隠せる・ペットのいたずら対策にも', url: 'https://www.amazon.co.jp/s?k=山崎実業+コンセントごと隠せる+壁付けケーブルラック&tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -583,17 +583,17 @@ const IDEAS = [
         title: 'シンク下を立てて使う',
         note: 'フライパンや鍋ぶたを立てて、排水管まわりのスペースもムダなく使う。',
         products: [
-          { name: '山崎実業 tower シンク下 伸縮 鍋蓋＆フライパンスタンド', sub: '幅に合わせて伸縮・フライパンも鍋ぶたも立てて収納', url: 'https://www.amazon.co.jp/s?k=山崎実業+シンク下+伸縮+鍋蓋%26フライパンスタンド+タワー&tag=heyakarte-22' },
-          { name: 'シンク下 伸縮ラック 2段', sub: '排水管をよけて設置・洗剤やボトルのストックに', url: 'https://www.amazon.co.jp/s?k=シンク下+収納ラック+伸縮+2段&tag=heyakarte-22' },
+          { name: '山崎実業 tower シンク下 伸縮 鍋蓋＆フライパンスタンド', sub: '幅に合わせて伸縮・フライパンも鍋ぶたも立てて収納', url: 'https://www.amazon.co.jp/s?k=山崎実業+シンク下+伸縮+鍋蓋%26フライパンスタンド+タワー&tag=heyakarte0b-22' },
+          { name: 'シンク下 伸縮ラック 2段', sub: '排水管をよけて設置・洗剤やボトルのストックに', url: 'https://www.amazon.co.jp/s?k=シンク下+収納ラック+伸縮+2段&tag=heyakarte0b-22' },
         ]
       },
       {
         title: '作業台を空ける',
         note: '浮かせる・隠す・引き出すで、作業台の上にモノを置かない。',
         products: [
-          { name: '山崎実業 マグネット キッチンペーパーホルダー', sub: '冷蔵庫の側面に貼るだけ', url: 'https://www.amazon.co.jp/s?k=山崎実業+マグネット+キッチンペーパーホルダー&tag=heyakarte-22' },
-          { name: '山崎実業 tower 隠せる調味料ラック', sub: 'コンロ横で油はねから守りながら目隠し', url: 'https://www.amazon.co.jp/s?k=山崎実業+隠せる+調味料ラック+タワー&tag=heyakarte-22' },
-          { name: '山崎実業 tower 家電下引き出し＆スライドテーブル', sub: '炊飯器や電子レンジの下に・湯気対策にも', url: 'https://www.amazon.co.jp/s?k=山崎実業+家電下+引き出し+スライドテーブル&tag=heyakarte-22' },
+          { name: '山崎実業 マグネット キッチンペーパーホルダー', sub: '冷蔵庫の側面に貼るだけ', url: 'https://www.amazon.co.jp/s?k=山崎実業+マグネット+キッチンペーパーホルダー&tag=heyakarte0b-22' },
+          { name: '山崎実業 tower 隠せる調味料ラック', sub: 'コンロ横で油はねから守りながら目隠し', url: 'https://www.amazon.co.jp/s?k=山崎実業+隠せる+調味料ラック+タワー&tag=heyakarte0b-22' },
+          { name: '山崎実業 tower 家電下引き出し＆スライドテーブル', sub: '炊飯器や電子レンジの下に・湯気対策にも', url: 'https://www.amazon.co.jp/s?k=山崎実業+家電下+引き出し+スライドテーブル&tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -641,31 +641,31 @@ const IDEAS = [
         title: 'ナチュラル',
         note: '木目とラタンでやさしい雰囲気に。どのテイストとも合わせやすい。',
         products: [
-          { name: 'ベルメゾン 洗えるラタン風バスケット', sub: '水洗いできる樹脂製・洗面所やランドリーにも', url: 'https://www.amazon.co.jp/dp/B0BD3JQ917?tag=heyakarte-22' },
-          { name: 'スリーピー 木製オープンラック 2段', sub: '天然木の桐材（無垢）・見せる収納にも', url: 'https://www.amazon.co.jp/dp/B07TZNZ7Z2?tag=heyakarte-22' },
+          { name: 'ベルメゾン 洗えるラタン風バスケット', sub: '水洗いできる樹脂製・洗面所やランドリーにも', url: 'https://www.amazon.co.jp/dp/B0BD3JQ917?tag=heyakarte0b-22' },
+          { name: 'スリーピー 木製オープンラック 2段', sub: '天然木の桐材（無垢）・見せる収納にも', url: 'https://www.amazon.co.jp/dp/B07TZNZ7Z2?tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'くすみカラー',
         note: '白い家具に1〜2点足すだけで、部屋の印象がやわらかくなる。',
         products: [
-          { name: '白井産業 カラーボックス ルチカ 3段', sub: 'グレイッシュピンク・ヘイズグリーンなどくすみカラー6色', url: 'https://www.amazon.co.jp/dp/B0CCCZ1LLD?tag=heyakarte-22' },
-          { name: 'ぼん家具 ふた付き収納ボックス', sub: 'カラーボックスに入るサイズ・折りたたみ式', url: 'https://www.amazon.co.jp/dp/B0113YDDLE?tag=heyakarte-22' },
+          { name: '白井産業 カラーボックス ルチカ 3段', sub: 'グレイッシュピンク・ヘイズグリーンなどくすみカラー6色', url: 'https://www.amazon.co.jp/dp/B0CCCZ1LLD?tag=heyakarte0b-22' },
+          { name: 'ぼん家具 ふた付き収納ボックス', sub: 'カラーボックスに入るサイズ・折りたたみ式', url: 'https://www.amazon.co.jp/dp/B0113YDDLE?tag=heyakarte0b-22' },
         ]
       },
       {
         title: '韓国風',
         note: '白・アイボリーと曲線のデザインで抜け感を出す。',
         products: [
-          { name: 'Russel ウェーブミラー', sub: '壁掛け・卓上の2WAY・ホワイトなど5色', url: 'https://www.amazon.co.jp/dp/B0CGPYH6MR?tag=heyakarte-22' },
-          { name: '山崎実業 tower 丸型サイドテーブル', sub: '天然木の天板×スチール・ベッド横やソファ横に', url: 'https://www.amazon.co.jp/s?k=山崎実業+tower+丸型サイドテーブル&tag=heyakarte-22' },
+          { name: 'Russel ウェーブミラー', sub: '壁掛け・卓上の2WAY・ホワイトなど5色', url: 'https://www.amazon.co.jp/dp/B0CGPYH6MR?tag=heyakarte0b-22' },
+          { name: '山崎実業 tower 丸型サイドテーブル', sub: '天然木の天板×スチール・ベッド横やソファ横に', url: 'https://www.amazon.co.jp/s?k=山崎実業+tower+丸型サイドテーブル&tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'レトロ',
         note: '丸いフォルムと濃いめの木目で落ち着いた雰囲気に。',
         products: [
-          { name: '天然木ミンディ材 キャビネット チェスト 幅80', sub: '完成品・脚付き・引き出しで生活感を隠せる', url: 'https://www.amazon.co.jp/dp/B0C5HMR6L1?tag=heyakarte-22' },
+          { name: '天然木ミンディ材 キャビネット チェスト 幅80', sub: '完成品・脚付き・引き出しで生活感を隠せる', url: 'https://www.amazon.co.jp/dp/B0C5HMR6L1?tag=heyakarte0b-22' },
         ]
       },
     ]
@@ -715,40 +715,40 @@ const IDEAS = [
         title: '水・食料',
         note: 'まずはここから。保存水は長期保存できるタイプが便利。食料は普段食べ慣れたものを少し多めに。',
         products: [
-          { name: '長期保存できる飲料水（2L×6本）', sub: '1人1日3Lが目安', url: 'https://www.amazon.co.jp/s?k=保存水+2L+6本+長期保存&tag=heyakarte-22' },
-          { name: 'アルファ米の非常食セット', sub: 'お湯や水を注ぐだけ・軽くて場所を取らない', url: 'https://www.amazon.co.jp/s?k=アルファ米+非常食+セット&tag=heyakarte-22' },
-          { name: 'レトルト・缶詰のローリングストックセット', sub: '普段食べながら備える', url: 'https://www.amazon.co.jp/s?k=ローリングストック+非常食+レトルト+缶詰&tag=heyakarte-22' },
+          { name: '長期保存できる飲料水（2L×6本）', sub: '1人1日3Lが目安', url: 'https://www.amazon.co.jp/s?k=保存水+2L+6本+長期保存&tag=heyakarte0b-22' },
+          { name: 'アルファ米の非常食セット', sub: 'お湯や水を注ぐだけ・軽くて場所を取らない', url: 'https://www.amazon.co.jp/s?k=アルファ米+非常食+セット&tag=heyakarte0b-22' },
+          { name: 'レトルト・缶詰のローリングストックセット', sub: '普段食べながら備える', url: 'https://www.amazon.co.jp/s?k=ローリングストック+非常食+レトルト+缶詰&tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'トイレ',
         note: '断水時に一番困りやすい。凝固剤や消臭袋が入っているタイプが使いやすい。',
         products: [
-          { name: '携帯トイレ 50回分セット', sub: '1人1日5回が目安', url: 'https://www.amazon.co.jp/s?k=携帯トイレ+簡易トイレ+50回&tag=heyakarte-22' },
+          { name: '携帯トイレ 50回分セット', sub: '1人1日5回が目安', url: 'https://www.amazon.co.jp/s?k=携帯トイレ+簡易トイレ+50回&tag=heyakarte0b-22' },
         ]
       },
       {
         title: '調理・明かり・電源',
         note: '停電や断水のときに、温かい食事と明かり、スマホの充電を確保する。',
         products: [
-          { name: 'イワタニ カセットコンロ＋カセットボンベ', sub: '温かい食事が取れる', url: 'https://www.amazon.co.jp/s?k=イワタニ+カセットコンロ+カセットボンベ+セット&tag=heyakarte-22' },
-          { name: 'LEDランタン・懐中電灯', sub: '部屋全体を照らせるランタンが便利', url: 'https://www.amazon.co.jp/s?k=LEDランタン+懐中電灯+防災&tag=heyakarte-22' },
-          { name: '大容量モバイルバッテリー', sub: 'スマホを何度か充電できるもの', url: 'https://www.amazon.co.jp/s?k=モバイルバッテリー+大容量+防災&tag=heyakarte-22' },
-          { name: '手回し充電ラジオライト', sub: '情報収集・充電・ライトが1台で', url: 'https://www.amazon.co.jp/s?k=手回し充電+ラジオ+ライト+防災&tag=heyakarte-22' },
+          { name: 'イワタニ カセットコンロ＋カセットボンベ', sub: '温かい食事が取れる', url: 'https://www.amazon.co.jp/s?k=イワタニ+カセットコンロ+カセットボンベ+セット&tag=heyakarte0b-22' },
+          { name: 'LEDランタン・懐中電灯', sub: '部屋全体を照らせるランタンが便利', url: 'https://www.amazon.co.jp/s?k=LEDランタン+懐中電灯+防災&tag=heyakarte0b-22' },
+          { name: '大容量モバイルバッテリー', sub: 'スマホを何度か充電できるもの', url: 'https://www.amazon.co.jp/s?k=モバイルバッテリー+大容量+防災&tag=heyakarte0b-22' },
+          { name: '手回し充電ラジオライト', sub: '情報収集・充電・ライトが1台で', url: 'https://www.amazon.co.jp/s?k=手回し充電+ラジオ+ライト+防災&tag=heyakarte0b-22' },
         ]
       },
       {
         title: '持ち出し用リュック',
         note: '避難が必要なときのために。最初から必要なものが入っているセットなら、迷わずそろえられる。',
         products: [
-          { name: '防災リュック 1人用セット', sub: '必要なものがまとめて入っている', url: 'https://www.amazon.co.jp/s?k=防災セット+1人用+防災リュック&tag=heyakarte-22' },
+          { name: '防災リュック 1人用セット', sub: '必要なものがまとめて入っている', url: 'https://www.amazon.co.jp/s?k=防災セット+1人用+防災リュック&tag=heyakarte0b-22' },
         ]
       },
       {
         title: 'しまう・まとめる',
         note: '備蓄は置き場所が決まっていると管理しやすい。ふた付きのボックスで、見直す日にそのまま確認できる。',
         products: [
-          { name: '防災グッズ用の収納ボックス', sub: 'ふた付き・積み重ねOK', url: 'https://www.amazon.co.jp/s?k=防災グッズ+収納ボックス+ふた付き&tag=heyakarte-22' },
+          { name: '防災グッズ用の収納ボックス', sub: 'ふた付き・積み重ねOK', url: 'https://www.amazon.co.jp/s?k=防災グッズ+収納ボックス+ふた付き&tag=heyakarte0b-22' },
         ]
       },
     ]
