@@ -678,6 +678,7 @@ const IDEAS = [
     icon: '🎒',
     title: '防災グッズを常備しておこう',
     sub: '水・食料・トイレから。普段の暮らしの延長で備える',
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80',
     column: `
       <p class="column-text">防災グッズは「全部そろえなきゃ」と思うと手が止まってしまう。まずは優先度の高いものから、少しずつで大丈夫。しまう場所まで決めておくと、いざというときに慌てない。</p>
       <div class="column-title">まずそろえたい優先度の高い6つ</div>
