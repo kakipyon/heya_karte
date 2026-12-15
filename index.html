@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>部屋カルテ</title>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="/icon-192.png" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="apple-mobile-web-app-title" content="部屋カルテ" />
+  <meta name="theme-color" content="#5fa856" />
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap');
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -214,6 +219,19 @@
         <div class="howto-item"><div class="howto-num">3</div><div class="howto-text">タスクを選ぶ</div></div>
         <div class="howto-item"><div class="howto-num">4</div><div class="howto-text">時間を決めて片付ける</div></div>
       </div>
+      <div style="margin-bottom:12px">
+  <div onclick="toggleHomeScreen()" style="display:flex;align-items:center;justify-content:space-between;cursor:pointer;padding:10px 14px;background:white;border-radius:10px;font-size:13px;color:#4d9146;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.05)">
+    <span>📲 ホーム画面に追加しよう</span>
+    <span id="homescreen-arrow">▼</span>
+  </div>
+  <div id="homescreen-content" style="display:none;background:white;border-radius:10px;padding:14px;margin-top:6px;font-size:13px;color:#555;line-height:1.7">
+    <p>アプリのようにワンタップで開けるようになります</p>
+    <p style="margin-top:10px"><b>🍎 iPhone（Safari）</b></p>
+    <p>1. 画面下の共有ボタン（□に↑のマーク）をタップ<br>2. 「ホーム画面に追加」をタップ<br>3. 右上の「追加」をタップ</p>
+    <p style="margin-top:10px"><b>🤖 Android（Chrome）</b></p>
+    <p>1. 画面右上の「︙」メニューをタップ<br>2. 「ホーム画面に追加」をタップ<br>3. 「追加」をタップ</p>
+  </div>
+</div>
     <button class="btn btn-primary" onclick="goToTimerOnlyMode()">⏱️ 撮影せずタイマーだけ使う</button>
     <div style="text-align:center; font-size:11px; color:#999; margin-top:16px; line-height:1.6;">
           当サイトは、Amazon.co.jpを宣伝しリンクすることによってサイトが紹介料を獲得できる手段を提供することを目的に設定されたアフィリエイトプログラムである、Amazonアソシエイト・プログラムの参加者です。
@@ -874,6 +892,17 @@ function showToast(msg) {
 function toggleTips() {
   const content = document.getElementById('tips-content');
   const arrow = document.getElementById('tips-arrow');
+  if (content.style.display === 'none') {
+    content.style.display = 'block';
+    arrow.textContent = '▲';
+  } else {
+    content.style.display = 'none';
+    arrow.textContent = '▼';
+  }
+}
+function toggleHomeScreen() {
+  const content = document.getElementById('homescreen-content');
+  const arrow = document.getElementById('homescreen-arrow');
   if (content.style.display === 'none') {
     content.style.display = 'block';
     arrow.textContent = '▲';
