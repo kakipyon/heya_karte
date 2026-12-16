@@ -761,7 +761,7 @@ const IDEAS = [
     icon: '🗑️',
     title: '捨て方に迷うものの手放し方',
     sub: '大型家具・コスメ・電池・ぬいぐるみ',
-    image: 'https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1591528287446-43c9c0e1075e?w=600&q=80',
     column: `
       <p class="column-text">片付けをしていると、「これ、どうやって捨てるの？」と手が止まるものが出てくる。捨て方が分からないまま置いておくと、また部屋に戻ってしまいがち。気になるものから読んでみてね。</p>
       <p class="column-text">※ごみの出し方は市区町村によって違う。最後はお住まいの自治体のルールで確認してね。</p>
@@ -776,7 +776,7 @@ const IDEAS = [
     icon: '🛋️',
     title: '大きな家具の手放し方がわからない',
     sub: '売る・譲る・粗大ごみの選び方',
-    image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1703296958227-d01823347876?w=600&q=80',
     column: `
       <div class="column-title">大型家具は「重い・大きい」で止まりやすい</div>
       <p class="column-text">使っていないソファや棚があると分かっていても、運ぶのが大変で後回しに…。でも、手放し方の選択肢を知っておくと、意外とすぐに動ける。</p>
@@ -812,7 +812,7 @@ const IDEAS = [
     icon: '💄',
     title: '使いかけのコスメが捨てられない',
     sub: '中身と容器の分け方・捨てどき',
-    image: 'https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1522337956741-4b9ce9700652?w=600&q=80',
     column: `
       <div class="column-title">捨てどきの目安を知る</div>
       <div class="column-h2">⚫︎開封してから時間がたったもの</div>
@@ -845,7 +845,7 @@ const IDEAS = [
     icon: '🔋',
     title: '電池やスプレー缶の捨て方が不安',
     sub: '火事にならないための正しい出し方',
-    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1640545232337-5cb2c7b24ca8?w=600&q=80',
     column: `
       <div class="column-title">捨て方をまちがえると火事の原因に</div>
       <p class="column-text">モバイルバッテリーやスプレー缶をふつうのごみに混ぜると、ごみ収集車や処理施設で火事になることがある。片付けで出てきたら、ほかのごみとは分けておこう。</p>
@@ -878,7 +878,7 @@ const IDEAS = [
     icon: '🧸',
     title: 'ぬいぐるみや人形を手放せない',
     sub: '気持ちよく見送るための方法',
-    image: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1577368089740-7bbf4e2d9b63?w=600&q=80',
     column: `
       <div class="column-title">捨てられないのは、大切にしてきた証拠</div>
       <p class="column-text">顔があるものは、どうしても「ごみ」として扱いにくいもの。手放せない気持ちは自然なこと。無理に捨てなくても、気持ちよく見送る方法はいくつもある。</p>
