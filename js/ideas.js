@@ -753,6 +753,139 @@ const IDEAS = [
       },
     ]
   },
+  {
+    id: 'dispose_furniture',
+    tags: ['mindset'],
+    genre: 'A',
+    order: 40,
+    icon: '🛋️',
+    title: '大きな家具の手放し方がわからない',
+    sub: '売る・譲る・粗大ごみの選び方',
+    image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80',
+    column: `
+      <div class="column-title">大型家具は「重い・大きい」で止まりやすい</div>
+      <p class="column-text">使っていないソファや棚があると分かっていても、運ぶのが大変で後回しに…。でも、手放し方の選択肢を知っておくと、意外とすぐに動ける。</p>
+
+      <div class="column-title">まずは「次の人に使ってもらう」</div>
+      <div class="column-h2">⚫︎リサイクルショップの出張買取</div>
+      <p class="column-text">家まで見に来て、そのまま運び出してくれるお店も。ブランド家具や状態のいいものは、値段がつくことも。</p>
+      <div class="column-h2">⚫︎フリマアプリ・地元の譲り合いサービス</div>
+      <p class="column-text">大型家具は送料が高くなりがちなので、取りに来てもらえる地元の譲り合いサービスが便利。</p>
+      <div class="column-h2">⚫︎友人・知人に声をかける</div>
+      <p class="column-text">引っ越しや新生活の時期は、ちょうど家具を探している人が見つかりやすいタイミング。</p>
+
+      <div class="column-title">自治体の粗大ごみに出す</div>
+      <ul class="column-list">
+        <li>自治体の粗大ごみ受付（電話やネット）に申し込む</li>
+        <li>コンビニなどで処理券（シール）を買って貼る</li>
+        <li>指定された日に、指定の場所へ出す</li>
+      </ul>
+      <p class="column-text">引っ越しシーズンや年末は予約が埋まりやすいので、早めの申し込みがおすすめ。自分で処理施設に持ち込むと、安くなる自治体もある。</p>
+
+      <div class="column-title">「無料回収」の業者には注意</div>
+      <p class="column-text">トラックで巡回したり、チラシやネット広告で「無料回収」をうたったりする業者の中には、自治体の許可を持たない業者もいる。高額な料金を請求されたり、不法投棄されたりするトラブルも起きているので、頼むなら自治体の許可業者かどうかを確認してからにしよう。</p>
+
+      <p class="column-text">※粗大ごみのルールや料金は市区町村によって違う。お住まいの自治体のホームページで確認してね。</p>
+    `,
+    productGroups: []
+  },
+  {
+    id: 'dispose_cosmetics',
+    tags: ['mindset'],
+    genre: 'A',
+    order: 50,
+    icon: '💄',
+    title: '使いかけのコスメが捨てられない',
+    sub: '中身と容器の分け方・捨てどき',
+    image: 'https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=600&q=80',
+    column: `
+      <div class="column-title">捨てどきの目安を知る</div>
+      <div class="column-h2">⚫︎開封してから時間がたったもの</div>
+      <p class="column-text">マスカラやリキッドアイライナーは、開封後3か月ほどが目安と言われている。ファンデーションや口紅も、開封から1年を過ぎたら見直しを。</p>
+      <div class="column-h2">⚫︎ニオイ・色・質感が変わったもの</div>
+      <p class="column-text">油っぽいニオイがする、分離している、色が変わった…。肌トラブルの原因にもなるので、手放しどき。</p>
+      <div class="column-h2">⚫︎肌に合わなかったもの</div>
+      <p class="column-text">「もったいない」と取っておいても、結局使わないことがほとんど。未開封なら、家族や友人に譲るのもひとつ。</p>
+
+      <div class="column-title">基本は「中身」と「容器」を分ける</div>
+      <p class="column-text">中身は可燃ごみ、容器は素材ごと（プラスチック・ビン・金属）に分けて出すのが基本。</p>
+      <div class="column-h2">⚫︎リキッドファンデ・乳液など液体のもの</div>
+      <p class="column-text">牛乳パックやビニール袋に古い布や新聞紙を詰めて、中身を染み込ませてから可燃ごみに。排水口に流すのはNG。</p>
+      <div class="column-h2">⚫︎パウダー・アイシャドウ・口紅</div>
+      <p class="column-text">残った中身は綿棒やティッシュでかき出して可燃ごみへ。粉が飛び散らないように、新聞紙で包むと安心。</p>
+      <div class="column-h2">⚫︎マニキュア</div>
+      <p class="column-text">中身を新聞紙や布に出して乾かしてから可燃ごみに。ビンとふたは分けて出そう。</p>
+      <div class="column-h2">⚫︎「火気厳禁」のチューブ</div>
+      <p class="column-text">中身が残ったまま捨てると、破裂の原因になることも。できるだけ中身を出してから捨てよう。</p>
+
+      <p class="column-text">※容器の分別は市区町村によって違う。お住まいの自治体のルールで確認してね。</p>
+    `,
+    productGroups: []
+  },
+  {
+    id: 'dispose_danger',
+    tags: ['mindset'],
+    genre: 'A',
+    order: 60,
+    icon: '🔋',
+    title: '電池やスプレー缶の捨て方が不安',
+    sub: '火事にならないための正しい出し方',
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80',
+    column: `
+      <div class="column-title">捨て方をまちがえると火事の原因に</div>
+      <p class="column-text">モバイルバッテリーやスプレー缶をふつうのごみに混ぜると、ごみ収集車や処理施設で火事になることがある。片付けで出てきたら、ほかのごみとは分けておこう。</p>
+
+      <div class="column-title">モバイルバッテリー・充電式の電池</div>
+      <div class="column-h2">⚫︎燃えないごみに混ぜるのは絶対NG</div>
+      <p class="column-text">モバイルバッテリーやスマホ、ハンディファンなどに入っているリチウムイオン電池は、つぶれると発火することがある。</p>
+      <ul class="column-list">
+        <li>家電量販店などにある「小型充電式電池リサイクルBOX」に入れる</li>
+        <li>自治体の電池回収日や回収ボックスを利用する</li>
+        <li>端子部分にテープを貼って絶縁してから出す</li>
+        <li>ふくらんだり変形したりしているものは回収ボックスに入れず、自治体に相談する</li>
+      </ul>
+
+      <div class="column-title">乾電池・ボタン電池</div>
+      <p class="column-text">乾電池は自治体の分別ルールに沿って出す。ボタン電池は、家電量販店などの回収缶に入れられることが多い。どちらも端子にテープを貼っておくと安心。</p>
+
+      <div class="column-title">スプレー缶・カセットボンベ</div>
+      <p class="column-text">中身はできるだけ使い切ろう。穴をあけるかどうかは自治体によってルールが違い、最近は「穴あけ不要」の自治体も増えている。自己判断で穴をあけず、ルールを確認してから出そう。</p>
+
+      <p class="column-text">※回収方法は市区町村によって違う。お住まいの自治体のホームページで確認してね。</p>
+    `,
+    productGroups: []
+  },
+  {
+    id: 'dispose_doll',
+    tags: ['mindset'],
+    genre: 'A',
+    order: 70,
+    icon: '🧸',
+    title: 'ぬいぐるみや人形を手放せない',
+    sub: '気持ちよく見送るための方法',
+    image: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80',
+    column: `
+      <div class="column-title">捨てられないのは、大切にしてきた証拠</div>
+      <p class="column-text">顔があるものは、どうしても「ごみ」として扱いにくいもの。手放せない気持ちは自然なこと。無理に捨てなくても、気持ちよく見送る方法はいくつもある。</p>
+
+      <div class="column-title">手放す前に考えたいこと</div>
+      <div class="column-h2">⚫︎本当に大切なものだけ残す</div>
+      <p class="column-text">全部を手放す必要はない。思い出の強い1〜2体だけ残して、飾る場所を決めてあげるのもひとつの方法。</p>
+      <div class="column-h2">⚫︎写真に残す</div>
+      <p class="column-text">手放す前に写真を撮っておくと、思い出は手元に残る。並べて撮ると、意外と気持ちの整理がつく。</p>
+
+      <div class="column-title">気持ちよく見送る方法</div>
+      <div class="column-h2">⚫︎寺社の人形供養に持ち込む</div>
+      <p class="column-text">人形供養をしてくれる寺社では、僧侶による読経などのあとにお焚き上げをするのが一般的。受付の時期や、ぬいぐるみが対象かどうかは寺社によって違うので、事前に確認を。</p>
+      <div class="column-h2">⚫︎供養祭・郵送の供養サービスを使う</div>
+      <p class="column-text">葬儀場などが開く「人形供養祭」や、箱に詰めて送るだけの郵送供養サービスもある。近くに受け付けてくれる寺社がない人にも便利。</p>
+      <div class="column-h2">⚫︎寄付する・譲る</div>
+      <p class="column-text">きれいなぬいぐるみは、寄付を受け付けている団体に送って、また誰かに遊んでもらう方法も。寄付先によって受け付ける条件が違うので、事前に確認しよう。</p>
+      <div class="column-h2">⚫︎自宅で見送る</div>
+      <p class="column-text">ごみとして出す場合も、「ありがとう」と声をかけてから、白い紙や布で包んで出すと、気持ちの区切りがつきやすくなる。顔を布で覆うだけでも、心理的なハードルが下がる。</p>
+    `,
+    productGroups: []
+  },
   // 今後ここにカテゴリを追加していく
 ];
 
