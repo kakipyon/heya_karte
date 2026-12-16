@@ -754,10 +754,25 @@ const IDEAS = [
     ]
   },
   {
-    id: 'dispose_furniture',
+    id: 'dispose',
     tags: ['mindset'],
     genre: 'A',
     order: 40,
+    icon: '🗑️',
+    title: '捨て方に迷うものの手放し方',
+    sub: '大型家具・コスメ・電池・ぬいぐるみ',
+    image: 'https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=600&q=80',
+    column: `
+      <p class="column-text">片付けをしていると、「これ、どうやって捨てるの？」と手が止まるものが出てくる。捨て方が分からないまま置いておくと、また部屋に戻ってしまいがち。気になるものから読んでみてね。</p>
+      <p class="column-text">※ごみの出し方は市区町村によって違う。最後はお住まいの自治体のルールで確認してね。</p>
+    `,
+    productGroups: []
+  },
+  {
+    id: 'dispose_furniture',
+    parent: 'dispose',
+    genre: 'A',
+    order: 10,
     icon: '🛋️',
     title: '大きな家具の手放し方がわからない',
     sub: '売る・譲る・粗大ごみの選び方',
@@ -791,9 +806,9 @@ const IDEAS = [
   },
   {
     id: 'dispose_cosmetics',
-    tags: ['mindset'],
+    parent: 'dispose',
     genre: 'A',
-    order: 50,
+    order: 20,
     icon: '💄',
     title: '使いかけのコスメが捨てられない',
     sub: '中身と容器の分け方・捨てどき',
@@ -824,9 +839,9 @@ const IDEAS = [
   },
   {
     id: 'dispose_danger',
-    tags: ['mindset'],
+    parent: 'dispose',
     genre: 'A',
-    order: 60,
+    order: 30,
     icon: '🔋',
     title: '電池やスプレー缶の捨て方が不安',
     sub: '火事にならないための正しい出し方',
@@ -857,9 +872,9 @@ const IDEAS = [
   },
   {
     id: 'dispose_doll',
-    tags: ['mindset'],
+    parent: 'dispose',
     genre: 'A',
-    order: 70,
+    order: 40,
     icon: '🧸',
     title: 'ぬいぐるみや人形を手放せない',
     sub: '気持ちよく見送るための方法',
@@ -889,9 +904,9 @@ const IDEAS = [
   // 今後ここにカテゴリを追加していく
 ];
 
-// ジャンル→番号の順に並べた記事一覧
+// ジャンル→番号の順に並べた記事一覧（まとめ記事の子記事は一覧に出さない）
 function sortedIdeas() {
-  return [...IDEAS].sort((a, b) => {
+  return IDEAS.filter(i => !i.parent).sort((a, b) => {
     if (a.genre !== b.genre) return a.genre.localeCompare(b.genre);
     return a.order - b.order;
   });
@@ -965,6 +980,18 @@ function ideaCardHtml(idea) {
     </div>`;
 }
 
+// まとめ記事なら子記事を、子記事なら同じまとめの他の子記事をカードで並べる
+function seriesSectionHtml(idea) {
+  const parentId = idea.parent || idea.id;
+  const series = IDEAS.filter(i => i.parent === parentId && i.id !== idea.id).sort((a, b) => a.order - b.order);
+  if (series.length === 0) return '';
+  return `
+    <div class="other-ideas-section">
+      <div class="other-ideas-title">${idea.parent ? '同じシリーズの記事' : 'くわしく読む'}</div>
+      ${series.map(ideaCardHtml).join('')}
+    </div>`;
+}
+
 // 一覧を描画
 function renderIdeas() {
   const container = document.getElementById('ideas-container');
@@ -999,6 +1026,7 @@ function openIdea(id) {
       <div class="idea-detail-sub">${idea.sub}</div>
     </div>
     <div class="column-section">${idea.column}</div>
+    ${seriesSectionHtml(idea)}
     ${idea.productGroups.length > 0 ? `
       <div class="action-btn-section">
         <button class="action-btn" onclick="switchTab(0)">📷 部屋を撮って片付けをはじめる</button>
