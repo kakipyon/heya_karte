@@ -671,6 +671,82 @@ const IDEAS = [
     ]
   },
   {
+    id: 'entrance',
+    tags: ['small_items'],
+    genre: 'C',
+    order: 30,
+    icon: '🚪',
+    title: '素敵なお家は玄関から',
+    sub: '靴・傘・鍵・出かける前の小物の定位置づくり',
+    image: 'https://images.unsplash.com/photo-1771354959667-96360bf59eab?w=600&q=80',
+    column: `
+      <p class="column-text">玄関は、帰ってきて最初に目に入る場所。靴が出しっぱなし、傘が立てかけたまま、鍵がどこかへ行った…。玄関が片付くと家全体がすっきり見えて、出かける準備もラクになる。</p>
+
+      <div class="column-title">まずは「出しておく靴」を決める</div>
+      <div class="column-h2">⚫︎出しっぱなしは1人1足まで</div>
+      <p class="column-text">たたきに出しておく靴は、毎日はく1足だけ。それ以外は靴箱へ。たたきに何もないだけで、玄関は広く見える。</p>
+      <div class="column-h2">⚫︎靴箱は「はかない靴」から見直す</div>
+      <p class="column-text">何年もはいていない靴、きつくて痛い靴は手放す候補。靴箱に余裕ができると、出しっぱなしの靴も戻しやすくなる。</p>
+      <div class="column-h2">⚫︎足りないときは「縦」に増やす</div>
+      <p class="column-text">靴箱の中の空いた高さに伸縮ラックを入れると、同じ棚に靴を2段で並べられる。</p>
+
+      <div class="column-title">傘は「本数」と「置き場所」を決める</div>
+      <div class="column-h2">⚫︎家族の人数＋1本まで</div>
+      <p class="column-text">気づくと増えているビニール傘。家族の人数分＋予備1本を目安にして、それ以外は手放そう。</p>
+      <div class="column-h2">⚫︎床に置かない・ドアにつける</div>
+      <p class="column-text">玄関が狭いなら、スリムな傘立てか、玄関ドアにつけるマグネット式の傘立てがおすすめ。ぬれた傘は乾かしてからしまうと、ニオイやカビを防げる。</p>
+
+      <div class="column-title">鍵は「帰ったらすぐ掛ける」</div>
+      <div class="column-h2">⚫︎置き場所は1か所だけ</div>
+      <p class="column-text">カバンの中、テーブルの上、ポケット…と置き場所が増えるほど、探す時間も増える。玄関ドアや靴箱の横にキーフックをつけて、帰ったらすぐ掛けるのを習慣にしよう。家族の鍵も同じ場所にまとめると、「鍵どこ？」がなくなる。</p>
+
+      <div class="column-title">出かける前の小物も玄関にまとめる</div>
+      <p class="column-text">マスク、ハンカチ、エコバッグ、印鑑…。出かける直前に家の中を探し回るものは、玄関に定位置を作ると忘れ物が減る。</p>
+      <ul class="column-list">
+        <li>マスク・ティッシュ：ドアにつけるケースやトレイに</li>
+        <li>印鑑・ボールペン：宅配の受け取り用に、キーフックの近くへ</li>
+        <li>エコバッグ：折りたたんでカゴやフックに</li>
+        <li>日焼け止め・虫よけ：季節のものは小さなトレイにまとめる</li>
+      </ul>
+      <p class="column-text">置くものを増やしすぎると玄関がごちゃつくので、「毎日使うものだけ」にしぼるのがポイント。</p>
+
+      <p class="column-text">※マグネット式の収納は、スチール製のドアや壁にしかつかない。買う前に磁石がつくか確認してね。</p>
+    `,
+    productGroups: [
+      {
+        title: '靴',
+        note: '靴箱の中やたたきの上を、縦に使って収納量を増やす。',
+        products: [
+          { name: '山崎実業 伸縮シューズラック フレーム', sub: '幅41〜70cmで伸縮・下駄箱の下にも収まる', url: 'https://www.amazon.co.jp/dp/B008F0SZUY?tag=heyakarte0b-22' },
+          { name: '山崎実業 tower 浮かせる伸縮シューズラック', sub: '幅45.5〜80cm・たたきの上の空間を使える', url: 'https://www.amazon.co.jp/dp/B09R6XCT4B?tag=heyakarte0b-22' },
+        ]
+      },
+      {
+        title: '傘置き',
+        note: '狭い玄関でも場所を取らない、スリム型とドアにつけるタイプ。',
+        products: [
+          { name: '山崎実業 tower スリム傘立て', sub: '玄関の隅に置けるコンパクトサイズ', url: 'https://www.amazon.co.jp/dp/B085K9KFQM?tag=heyakarte0b-22' },
+          { name: '山崎実業 マグネット傘立て スマート', sub: 'スチール製の玄関ドアに磁石でつける', url: 'https://www.amazon.co.jp/dp/B00B547YSG?tag=heyakarte0b-22' },
+        ]
+      },
+      {
+        title: '鍵置き',
+        note: '帰ったらすぐ掛けられる場所に。トレイ付きなら印鑑や小銭も置ける。',
+        products: [
+          { name: '山崎実業 マグネットキーフック＆トレイ スマート', sub: '鍵を掛けて、トレイに印鑑や小物も', url: 'https://www.amazon.co.jp/dp/B0154HAWHE?tag=heyakarte0b-22' },
+          { name: '山崎実業 マグネットキーフック リン', sub: '木目調・カバーの中に印鑑をしまえる', url: 'https://www.amazon.co.jp/dp/B00A3MW3D2?tag=heyakarte0b-22' },
+        ]
+      },
+      {
+        title: '出かける前の小物',
+        note: 'マスクやティッシュを玄関ドアにまとめて、取り忘れを防ぐ。',
+        products: [
+          { name: '山崎実業 tower マグネットマスクホルダー トレー付き', sub: 'マスクを掛けて、トレーに鍵や小物も置ける', url: 'https://www.amazon.co.jp/dp/B0B8SG6Z9M?tag=heyakarte0b-22' },
+        ]
+      },
+    ]
+  },
+  {
     id: 'bosai',
     tags: ['small_items'],
     genre: 'C',
